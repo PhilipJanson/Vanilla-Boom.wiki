@@ -1,4 +1,6 @@
 ```
+Version 2.1.0.0
+---------------
 Updated mod to 1.20.1
 Added:
 - Cherry Bookshelf, Ladder, Stair, Slab, Fence and Fence Gate variants
