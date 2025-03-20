@@ -1,4 +1,14 @@
 ```
+Updated mod to 1.20.1
+Added:
+- Cherry Bookshelf, Ladder, Stair, Slab, Fence and Fence Gate variants
+Modified:
+- Moved modified loot table locations
+- Easel crafting recipe
+Fixed:
+- Fishing loot modifier not working causing empty fishing results
+- Wrong dust colors for Bone Sand, Wither Bone Sand, Sugar and Blaze Powder Block
+
 Version 1.8.6.0
 ---------------
 Added:
