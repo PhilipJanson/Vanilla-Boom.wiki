@@ -1,4 +1,11 @@
 ```
+Version 2.1.1.0
+---------------
+Changed modloader to NeoForge
+Updated mod to 1.20.2
+Fixed:
+- Result count in painting recipes are ignored
+- Recipe list wrongly updating in Easel
 Version 2.1.0.0
 ---------------
 Updated mod to 1.20.1
