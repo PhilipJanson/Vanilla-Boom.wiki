@@ -1,4 +1,30 @@
 ```
+Version 2.1.3.0
+---------------
+Updated mod to 1.20.6
+Notes:
+- Creative menu sorting is broken in 1.20.6. Sorting will be fixed in 1.21
+Added:
+- NeoForge version checker
+- Missing minecraft tags
+- Missing common tags
+- Missing mod tags
+- Missing furnace fuels
+- Missing composter items
+Modified:
+- Easel blocks stores the dyes, canvas and selected index when the menu is closed
+- Easel menus display ingedients for all paintings in their tooltips.
+- Paintings crafted by the Easel or placed with the specific painting variant item now drops their variant sensitive items when broken.
+- Recipe format for painting recipes
+- Recipes for Bone and Wither Bone Blocks
+- Moved all Forge/Neoforge tags to the common directory
+- Loot tables modifiers injected with GLMs are now in the vanillaboom/loot_tables/modifiers directory
+- Furnace fuels and Composter items are no longer hardcoded and can be modified with data packs
+Fixed:
+- Easel Block menu crashes
+- Wither Bone Meal not producing particle effects and sound when in dispenser
+- Wither Bone Meal not producing particle effects and sound for other players than the user
+
 Version 2.1.2.0
 ---------------
 Updated mod to 1.20.4
@@ -27,6 +53,7 @@ Fixed:
 
 Version 1.8.6.0
 ---------------
+Updated License for Mod
 Added:
 - Easel
 - Crafting system for Painting variants
@@ -58,7 +85,6 @@ Modified:
 - Renamed Cooked Egg to Fried Egg
 - Particle effect for Wither Bone Meal
 - Sound effect for Wither Bone Meal
-- Updated License for Mod
 Retextured:
 - All Bookshelf variants
 - Obsidian Bricks, Obsidian Pillar, Chiseled Obsidian
