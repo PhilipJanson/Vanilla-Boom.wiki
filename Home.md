@@ -25,7 +25,8 @@ blocks, items, mobs and structures, are in the spirit of the vanilla game.
 > transparent version of glass. Can be crafted into Soul Glass Panes. Soul Glass can be crafted into
 > Stained Soul Glass.
 
-> `Gold Bars` Gold equivalent of Iron Bars.
+> `Gold and Copper Bars` Gold and Copper equivalent of Iron Bars. The Copper Bars have a normal,
+> exposed, weathered and oxidized version and can be waxed to prevent oxidation.
 
 > `Peridotite` Peridotite is a new type of stone variation that generates in large chunks around
 > the world.
