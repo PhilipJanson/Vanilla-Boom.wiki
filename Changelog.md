@@ -1,4 +1,9 @@
 ```
+Version 2.1.4.1
+---------------
+Fixed:
+- Server crash on start
+
 Version 2.1.4.0
 ---------------
 Updated mod to 1.21.1
