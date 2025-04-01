@@ -1,4 +1,15 @@
 ```
+Version 2.1.4.0
+---------------
+Updated mod to 1.21.1
+Added:
+- Copper Bars blocks
+- Easel painting recipes for all new painting variants
+Fixed:
+- Rain Detector block rendering issues
+- Gold Bars wrong block model
+- Creative menu sorting
+
 Version 2.1.3.0
 ---------------
 Updated mod to 1.20.6
