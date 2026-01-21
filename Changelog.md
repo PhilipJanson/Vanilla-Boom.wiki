@@ -55,6 +55,11 @@ Fixed:
 - Result count in painting recipes are ignored
 - Recipe list wrongly updating in Easel
 
+Version 2.1.0.1
+---------------
+Fixed:
+- Server crash on start
+
 Version 2.1.0.0
 ---------------
 Updated mod to 1.20.1
